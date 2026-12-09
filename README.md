@@ -74,11 +74,11 @@ Try content created with ThreeMod directly in your browser, without installing a
 ## Repository layout
 
 - **Root**: Introduction, installation instructions, and related materials for the ThreeMod desktop packages available in Releases
-- **Player source**: Distribution is currently in preparation.
+- **Player source**: Distributed separately at [Niceofer/threemod-ai-rpg](https://github.com/Niceofer/threemod-ai-rpg) (MIT License)
 
 ## Publish your project
 
-Self-hosting instructions for publishing your projects will be provided when the player source is released. Player source distribution is currently in preparation.
+To self-host and publish projects exported from ThreeMod, use the standalone player repository: [Niceofer/threemod-ai-rpg](https://github.com/Niceofer/threemod-ai-rpg). Export your project bundle from the ThreeMod desktop app and follow the setup guide in that repository's README.
 
 ## Terms of use
 

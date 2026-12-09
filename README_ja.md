@@ -74,11 +74,11 @@ ThreeMod で制作したコンテンツを、インストールせずにブラ�
 ## リポジトリ構成
 
 - **ルート**: Releases で配布される ThreeMod デスクトップパッケージの紹介、インストール案内、関連資料
-- **プレイ用ソース**: 現在配布準備中です。
+- **プレイ用ソース**: 別リポジトリ [Niceofer/threemod-ai-rpg](https://github.com/Niceofer/threemod-ai-rpg) にて MIT ライセンスで配布されています。
 
 ## 公開する
 
-プロジェクトを自分のサーバーで公開する手順は、プレイ用ソースの配布時に案内する予定です。プレイ用ソースの配布は現在準備中です。
+ThreeMod からエクスポートしたプロジェクトを自分のサーバーで公開するには、専用プレイヤーリポジトリ [Niceofer/threemod-ai-rpg](https://github.com/Niceofer/threemod-ai-rpg) をご利用ください。ThreeMod デスクトップアプリからプロジェクトバンドルをエクスポートし、同リポジトリの README に従って起動・公開できます。
 
 ## 利用条件
 

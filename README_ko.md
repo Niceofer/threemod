@@ -74,11 +74,11 @@ ThreeMod로 만든 콘텐츠를 설치 없이 브라우저에서 실행해 보�
 ## 저장소 구성
 
 - **루트**: Releases에 등록된 ThreeMod 데스크톱 패키지의 소개, 설치 안내와 관련 자료
-- **플레이용 소스**: 현재 배포 준비 중입니다.
+- **플레이용 소스**: 별도 저장소 [Niceofer/threemod-ai-rpg](https://github.com/Niceofer/threemod-ai-rpg)에서 MIT 라이선스로 배포됩니다.
 
 ## 서비스하기
 
-프로젝트를 직접 서버에 올려 공개하는 방법은 플레이용 소스 배포 시 안내할 예정입니다. 플레이용 소스 배포는 현재 준비 중입니다.
+ThreeMod에서 내보낸 프로젝트를 직접 서버에 올려 공개하려면 전용 플레이어 저장소인 [Niceofer/threemod-ai-rpg](https://github.com/Niceofer/threemod-ai-rpg)를 사용하세요. ThreeMod 데스크톱 앱에서 프로젝트 번들을 내보낸 뒤 해당 저장소의 README 안내에 따라 실행하고 배포할 수 있습니다.
 
 ## 이용 조건
 
